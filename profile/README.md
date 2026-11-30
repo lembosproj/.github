@@ -5,10 +5,6 @@
 </p>
 
 <p align="center">
-  An open-source internal developer platform built on versioned building blocks.
-</p>
-
-<p align="center">
   <a href="https://lembos.dev">Website</a> ·
   <a href="https://lembos.dev/docs">Docs</a> ·
   <a href="https://lembos.dev/docs/quickstart">Quickstart</a> ·
