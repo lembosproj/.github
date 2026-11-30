@@ -1,13 +1,10 @@
 <p align="center">
   <a href="https://lembos.dev">
-    <img src="logo.svg" alt="Lembos" width="96" height="96">
+    <img src="banner.jpg" alt="Lembos: the control plane for how software is deployed, configured and governed" width="100%">
   </a>
 </p>
 
-<h1 align="center">Lembos</h1>
-
 <p align="center">
-  <strong>The control plane for how software is deployed, configured and governed.</strong><br>
   An open-source internal developer platform built on versioned building blocks.
 </p>
 
