@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://lembos.dev">
-    <img src="banner.jpg" alt="Lembos: the control plane for how software is deployed, configured and governed" width="100%">
+    <img src="banner.jpg" alt="Lembos: the control plane for how software is deployed, configured and governed. Beside it, three shipwrights build a wooden ship by lamplight." width="100%">
   </a>
 </p>
 
