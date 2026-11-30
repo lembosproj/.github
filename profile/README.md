@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://lembos.dev">
-    <img src="https://lembos.dev/logo.svg" alt="Lembos" width="96" height="96">
+    <img src="logo.svg" alt="Lembos" width="96" height="96">
   </a>
 </p>
 
@@ -36,13 +36,6 @@ at once; and anyone can ask what happened, months later, and get an exact answer
 Lembos is not just a developer portal, and not only a service catalog. A portal is how people reach it,
 and a catalog is part of what it knows — neither is the thing itself.
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://lembos.dev/portal/releases-dark.png">
-    <img src="https://lembos.dev/portal/releases-light.png" alt="A release in the Lembos Portal that went from the sandbox into production, deploying to the eu-west slot first and eu-north second." width="860">
-  </picture>
-</p>
-
 ## What it does
 
 - **A catalog of your software.** Business domains, systems, components, APIs and resources, and how
@@ -72,43 +65,6 @@ and a catalog is part of what it knows — neither is the thing itself.
   anyone may create a dev environment" is something you can actually express.
 - **An audit trail by construction.** Every change is recorded, and every policy decision remembers the
   exact policy version it enforced, so a later edit cannot rewrite history.
-
-## A look inside
-
-<table>
-  <tr>
-    <td width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://lembos.dev/portal/component-dark.png">
-        <img src="https://lembos.dev/portal/component-light.png" alt="A component's page: its blueprint, owner and system, and a graph of what it consumes and depends on.">
-      </picture>
-      <p align="center"><sub>Every component, what it is built from and what it depends on</sub></p>
-    </td>
-    <td width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://lembos.dev/portal/environment-prod-dark.png">
-        <img src="https://lembos.dev/portal/environment-prod-light.png" alt="A production environment split into eu-north and eu-west slots, each healthy and matching what was asked for.">
-      </picture>
-      <p align="center"><sub>Environments split into slots, each reporting its own drift</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://lembos.dev/portal/blueprint-versions-dark.png">
-        <img src="https://lembos.dev/portal/blueprint-versions-light.png" alt="A blueprint's versions: one current, a draft, two deprecated and one withdrawn.">
-      </picture>
-      <p align="center"><sub>Golden paths as versioned blueprints, draft to withdrawn</sub></p>
-    </td>
-    <td width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://lembos.dev/portal/policies-dark.png">
-        <img src="https://lembos.dev/portal/policies-light.png" alt="The policies, each with what it governs, the version in force and when it is evaluated.">
-      </picture>
-      <p align="center"><sub>Guardrails checked before work is dispatched</sub></p>
-    </td>
-  </tr>
-</table>
 
 ## Who it is for
 
