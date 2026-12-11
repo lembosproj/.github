@@ -23,4 +23,4 @@ the change before you build it.
 
 ## Code of Conduct
 
-Everyone who takes part follows the [Code of Conduct](https://github.com/lembosproj/platform/blob/main/CODE-OF-CONDUCT.md).
+Everyone who takes part follows the [Code of Conduct](./CODE_OF_CONDUCT.md).

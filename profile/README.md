@@ -94,6 +94,6 @@ cloud accounts you already own. It is free and open source under the
 
 Lembos is young and changes often. Ideas, questions and contributions are welcome — read the
 [contributing guide](https://github.com/lembosproj/platform/blob/main/CONTRIBUTING.md) and the
-[code of conduct](https://github.com/lembosproj/platform/blob/main/CODE-OF-CONDUCT.md), or write to
+[code of conduct](https://github.com/lembosproj/.github/blob/main/CODE_OF_CONDUCT.md), or write to
 [info@lembos.dev](mailto:info@lembos.dev). To report a security problem, follow the
 [security policy](https://github.com/lembosproj/platform/blob/main/SECURITY.md) instead of opening an issue.
