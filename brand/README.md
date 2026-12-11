@@ -13,6 +13,15 @@ the Portal's in its `wwwroot`, and the site's logo and icons in lembos.dev — b
 | `lembos-shore.png`, `.jpg`            | 1792 × 768  | The harbour at dusk: the boat shed, the quay, a ship under sail       | Kept for pages that introduce the project         |
 | `lembos-shore-plain.png`              | 1792 × 768  | The same harbour, plainer                                             | Kept as the shore's alternative                   |
 
+## The logo
+
+The mark is a liburna: the light, fast galley of the ancient Adriatic, the kind of ship Lembos takes its name from. It
+began as a sketch of the liburna on Albania's 20 lekë coin. **Igla Keco**, a designer, turned that sketch into the
+cleaner, more professional versions the final mark was merged from: the sail over a hull whose oars are also the waves.
+The mark itself, as an SVG, is with the site's icons in lembos.dev (`src/frontend/public/logo.svg`).
+
+## Changing the artwork
+
 The PNGs are the originals; the JPEGs are what pages load. To change the banner, edit `lembos-banner.html`, render
 it at 1600 × 500, and replace both exports and `profile/banner.jpg`. The banner loads Roboto from Google Fonts
 (Apache 2.0); the painting inside it is embedded.
