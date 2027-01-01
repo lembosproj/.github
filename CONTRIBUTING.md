@@ -8,8 +8,8 @@ are made and reviewed, and applies here too.
 ## The Contributor License Agreement
 
 Every contribution is made under the [Contributor License Agreement](https://github.com/lembosproj/platform/blob/main/CLA.md).
-Tick **CLA Signed** in the pull request's description. Where the repository checks it, as lembos.dev does, the pull
-request cannot be merged until it is ticked.
+CLA assistant comments on your first pull request with a link to sign it, once for every Lembos repository, and the
+`license/cla` check passes when you have.
 
 ## How to contribute
 
